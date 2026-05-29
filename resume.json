@@ -1,0 +1,165 @@
+{
+  "personalInfo": {
+    "name": "C.E. Pushpalatha",
+    "title": "Project Lead & Software Programmer Analyst",
+    "contact": {
+      "email": "pushpaprem1403@gmail.com",
+      "phone": "+91 9677146783"
+    },
+    "links": {
+      "linkedin": "https://linkedin.com/in/c-e-pushpalatha",
+      "github": "https://github.com/cepushpalatha"
+    },
+    "location": "Chennai, Tamil Nadu, India",
+    "meta": {
+      "gender": "Female",
+      "dob": "30.03.1991",
+      "maritalStatus": "Married",
+      "native": "Chennai",
+      "noticePeriod": "Immediate Joinee"
+    }
+  },
+  "profileSummary": {
+    "text": "Versatile and results-driven Project Lead and Software Programmer Analyst with over 13 years of robust experience in software development, project management, and database systems. Proven track record in developing enterprise-scale ERP packages (STAGE & PROMAN) and advanced Transportation Management Systems (TRANSCOM) serving international clients. Expert in PowerBuilder, Sybase, Oracle, and modern technologies including Flutter mobile development and AI-augmented tools (ChatGPT, GitHub Copilot). Adept at leading cross-functional teams, formulating rigorous technical specifications, and delivering deterministic, highly secure business solutions.",
+    "totalExperience": "13 Years, 1 Month",
+    "domains": [
+      "PowerBuilder 11 & Appeon",
+      "Sybase 9.0 & Oracle",
+      "Flutter Mobile Development",
+      "AI-Augmented Engineering (Copilot, ChatGPT)"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Ashley Furniture India Pvt Ltd",
+      "role": "Project Lead",
+      "location": "Chennai, India",
+      "period": "Nov 2023 - Present",
+      "responsibilities": [
+        "Architect and direct the evolution of the global Transportation Management System for Ashley Furniture Industry, one of the largest transportation and retail groups in the US.",
+        "Championed the integration of AI-assisted engineering practices (ChatGPT, GitHub Copilot) to accelerate coding speed, refine code quality, and lead technical innovation.",
+        "Coordinate project timelines, conduct thorough code reviews, and ensure secure software delivery satisfying international standards."
+      ]
+    },
+    {
+      "company": "Gavs Technologies Pvt Ltd",
+      "role": "Project Lead",
+      "location": "Chennai, India",
+      "period": "May 2023 - Nov 2023",
+      "responsibilities": [
+        "Supervised cross-functional teams in upgrading enterprise software suites.",
+        "Spearheaded database schema improvements and query optimization routines in Oracle/Sybase settings."
+      ]
+    },
+    {
+      "company": "Customer Analytics India Pvt Ltd",
+      "role": "Project Lead",
+      "location": "Chennai, India",
+      "period": "Dec 2018 - May 2023",
+      "responsibilities": [
+        "Led development and enhancements for TRANSCOM, a fleet management platform tracking pick-ups, drop-offs, and routes for drivers, tractors, and trailers.",
+        "Calculated and validated complex driver payroll systems based on trip miles and active hours, exporting reliable weekly payroll data directly to Ultipro.",
+        "Bridged communications between product management, engineering staff, and international stakeholders."
+      ]
+    },
+    {
+      "company": "Eco-tech Software Pvt. Ltd.",
+      "role": "Software Programmer Analyst",
+      "location": "Chennai, India",
+      "period": "Oct 2013 - Dec 2018",
+      "responsibilities": [
+        "Developed and maintained modules inside enterprise ERP packages STAGE and PROMAN, specializing in Order Booking, Security, and Address tracking.",
+        "Authored triggers, complex stored procedures, and modular functions in Sybase databases to optimize inventory management and financial tracking.",
+        "Conducted unit tests and resolved application bugs to guarantee strict compliance with client SLA specifications."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Transportation Management System (Ashley & Gavs Mobile App)",
+      "duration": "4 Years, 1 Month (Total Cumulative)",
+      "description": "Created and deployed highly scalable Android and iOS mobile applications published in the Google Play Store and Apple App Store for real-time track and trace functionalities.",
+      "details": [
+        "Implemented real-time GPS driver tracking, built-in chatting interface, and media capturing tools (photo, video recording) using Flutter and Dart.",
+        "Leveraged AI-assisted development tools (Copilot, ChatGPT) to optimize network bandwidth consumption and local state caching.",
+        "Designed conversational group chat features styled after WhatsApp and Instagram interfaces to boost user engagement."
+      ]
+    },
+    {
+      "name": "Transportation Management System (TRANSCOM)",
+      "duration": "4 Years, 2 Months",
+      "description": "Developed an end-to-end web/desktop suite to manage fleet configurations, tractor-trailer scheduling, and driver performance.",
+      "details": [
+        "Formulated payroll algorithms calculations leveraging geo-positioning metrics (miles and trip durations).",
+        "Configured robust weekly export payloads dispatched to Ultipro, ensuring accurate and error-free payroll disbursements.",
+        "Maintained high platform availability and low latency query handling under heavy concurrency."
+      ]
+    },
+    {
+      "name": "STAGE & PROMAN (Textile & Garment ERP)",
+      "duration": "5 Years, 2 Months",
+      "description": "An integrated business software package supporting production planning, purchase tracking, financial ledgers, payroll management, and inventory controls.",
+      "details": [
+        "Owned development of Order Booking, Security controls, and Address management systems.",
+        "Refined transactional procedures to maintain data integrity across hundreds of inventory transactions daily.",
+        "Consulted directly with export-oriented companies to build custom reporting mechanisms."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Information Technology",
+      "institution": "MIT Campus, Anna University",
+      "location": "Chennai, India",
+      "year": "2009 - 2013"
+    },
+    {
+      "degree": "Higher Secondary Course (H.S.C)",
+      "institution": "R.K.M Saradha Vidyalaya",
+      "location": "Chennai, India",
+      "year": "2009"
+    },
+    {
+      "degree": "Secondary School Leaving Certificate (S.S.L.C)",
+      "institution": "R.K.M Saradha Vidyalaya",
+      "location": "Chennai, India",
+      "year": "2007"
+    }
+  ],
+  "skills": {
+    "core": [
+      "PowerBuilder 11",
+      "Appeon",
+      "Flutter & Dart",
+      "PL/SQL",
+      "T-SQL"
+    ],
+    "database": [
+      "Sybase ASE 9.0",
+      "Oracle DB",
+      "SQL Server",
+      "Stored Procedures",
+      "Database Triggers",
+      "Performance Tuning"
+    ],
+    "modern": [
+      "Generative AI",
+      "GitHub Copilot",
+      "ChatGPT Integration",
+      "Ultipro Integration",
+      "RESTful APIs",
+      "Git & CI/CD",
+      "Agile Project Management"
+    ]
+  },
+  "achievements": [
+    "Published research and won the Best Paper Award at the International Conference on Recent Trends in Information Technology (ICRTIT'13).",
+    "Won the Best Presentation Award for the Free Open Source Software Stall.",
+    "Promoted to Project Lead inside Gavs and Ashley Furniture within short timelines due to exceptional technical execution."
+  ],
+  "competencies": [
+    "Ability to grasp complex business requirements and deliver high-fidelity technical solutions.",
+    "Strong technical leadership and coaching abilities inside cross-functional environments.",
+    "Excellent interpersonal, presentation, and team coordination skills."
+  ]
+}
